@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora de malandro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculadora">
+        <h2>Calculadora</h2>
+        
+        <input type="number" id="numero1" placeholder="Número 1">
+        <input type="number" id="numero2" placeholder="Número 2">
+
+        <br><br>
+        
+        <button onclick="calcular('soma')">+</button>
+        <button onclick="calcular('subtracao')">-</button>
+        <button onclick="calcular('multiplicacao')">x</button>
+        <button onclick="calcular('divisao')">/</button>
+
+        <h3>Resultado: <span id="resultadoFinal">0</span></h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
